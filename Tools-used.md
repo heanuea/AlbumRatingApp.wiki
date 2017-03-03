@@ -1,0 +1,1 @@
+Bootstrap, devise, simple form and sass gems 
